@@ -26,6 +26,8 @@ Using Daisho as a high bandwidth Software Defined Radio platform, implement simu
 
 A student well suited to this project would have some C experience, some FPGA experience, and some DSP experience.
 
+potential mentor: Michael Ossmann
+
 ### Protocol Analysis Software?
 
 Any Wireshark dissectors needed?
