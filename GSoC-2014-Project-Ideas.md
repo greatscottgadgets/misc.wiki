@@ -45,9 +45,30 @@ Anything that can be done differently than dumping into Wireshark?
 
 ## Other
 
-### Advanced Signal Visualization
+### Advanced Signal Visualization and Analysis
 
-enhancements to Jared's software
+Interest in Software-Defined Radio (SDR) is intensifying in the hacker community. Software for locating, visualizing, and dissecting unknown target signals is lacking at present. I propose creating an open framework for viewing wideband signal captures, identifying and extracting interesting features, and analyzing those features to obtain the data within:
+
+1. Display simultaneous spectrogram and time-domain views of a captured signal.
+2. Ability to select regions of the frequency- or time-domain view for deeper analysis. This includes support for 2D selection within the spectrogram to eliminate signals outside the frequency range of interest.
+3. Demodulation view, showing the selected signal's instantaneous amplitude, frequency, and other characteristics.
+4. Signal analysis, allowing symbol filters to be applied to the target signal.
+5. Symbol filter processing options to combine the symbol filter outputs into a symbol stream suitable for clock and symbol recovery.
+6. Clock recovery view which allows manual grid placement of symbol timing, or application of algorithmic clock recovery.
+7. Recovered bits output.
+8. GNU Radio flow graph generation from the symbol and clock recovery parameters.
+9. Analyze the entire capture file (or another capture file) using the obtained parameters.
+10. Statistical analysis of bits recovered candidate data from the analysis, to identify likely packet length(s), preamble/access code/header/ID) fields, CRC/checksum field, and data field boundaries.
+
+I have already done some preliminary work on this, including:
+
+1. Identification of signals against the noise floor.
+2. ASK/OOK and FSK demodulation algorithms with tweak-able parameters.
+3. Somewhat successful attempts at identifying modulation characteristics.
+4. Heuristics and techniques for identifying bit encoding (e.g. Manchester vs. differential Manchester), data field delineation, CRC vs. checksums vs. parity vs. check fields.
+5. Viewing and zooming of spectrograms of large capture files.
+
+potential mentor: Jared Boone, ShareBrained Technology
 
 ### Pentoo on the Beagle Bone Black?
 
