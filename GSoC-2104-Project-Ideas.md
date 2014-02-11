@@ -1,28 +1,28 @@
-# Ubertooth
+## Ubertooth
 
-## ANT and ANT+ Protocol Monitoring
+### ANT and ANT+ Protocol Monitoring
 
 idea text
 
-# Daisho
+## Daisho
 
-## All-Channel Bluetooth Monitoring
+### All-Channel Bluetooth Monitoring
 
-## Protocol Analysis Software?
+### Protocol Analysis Software?
 
 Any Wireshark dissectors needed?
 Anything that can be done differently than dumping into Wireshark?
 
-# HackRF
+## HackRF
 
-## 802.11 on HackRF
+### 802.11 on HackRF
 
-# Other
+## Other
 
-## Advanced Signal Visualization
+### Advanced Signal Visualization
 
 enhancements to Jared's software
 
-## Pentoo on the Beagle Bone Black
+### Pentoo on the Beagle Bone Black?
 
-## PCIe stuff?
+### PCIe stuff?
