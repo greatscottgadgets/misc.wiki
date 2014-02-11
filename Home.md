@@ -1,1 +1,2 @@
-Welcome to the misc wiki!
+## Great Scott Gadgets miscellaneous projects and activities wiki
+
