@@ -2,7 +2,13 @@
 
 ### ANT and ANT+ Protocol Monitoring
 
-idea text
+ANT is a widely used wireless protocol, often found in sporting equipment, ANT+ is an advanced version of the protocol that implements device profiles on top of ANT.  The goal of this project would be to add ANT and ANT+ protocol support to the Ubertooth One device. The project would consist of one or more of the following:
+
+1. Passive ANT packet receiver, involving host code and firmware for the Ubertooth. (Language: mostly C)
+
+2. Passive ANT+ reception, based on [1], extracting additional information such as device profiles and network layout. This will require extracting data from received ANT packets and displaying it appropriately, perhaps in Wireshark. (Language: preferably C, maybe Python)
+
+3. ANT packet injection, using an Ubertooth to inject packets in to ANT connections. For timing reasons this will most likely need to be implemented in firmware on the Ubertooth. (Language:C)
 
 ## Daisho
 
