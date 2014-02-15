@@ -45,6 +45,10 @@ Anything that can be done differently than dumping into Wireshark?
 
 ### RF-Disciplined Oscillator
 
+Many radio signals are transmitted with high stability time sources.  These include WWV, WWVB, and other time stations; GPS and other GNSS systems; and GSM and other cellular systems.  Develop a software tool based on GNU Radio that can extract frequency information from any of several such sources and can be used to discipline a reference oscillator in software.  Provide an example application that uses two clock-synchronized HackRF Ones, one to receive the time reference signal and one to transmit or receive another signal with carrier frequency and symbol clock disciplined in software.  Port the capability to firmware for HackRF One, allowing a single HackRF to produce an RF-disciplined 10 MHz reference clock output on the CLKOUT port.
+
+potential mentor: Michael Ossmann
+
 ### 802.11 on HackRF
 
 ## Other
